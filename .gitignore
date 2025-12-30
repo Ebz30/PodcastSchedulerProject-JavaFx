@@ -1,0 +1,30 @@
+# Compiled class files
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Build directories
+build/
+target/
+bin/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# IDE temporary files
+*.swp
+*.swo
+*~
+
+# Episode data file (generated at runtime)
+episodes.txt
+
+# Java module files
+*.jar
+*.zip
